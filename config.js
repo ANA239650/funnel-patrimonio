@@ -9,7 +9,7 @@ window.FUNNEL = {
   lead_magnet: "clase-patrimonio",
 
   marca: {
-    nombre: "Ana Montanaro",
+    nombre: "Patrimonio",
     // Ruta o URL de tu logo (opcional). Ejemplo: "logo.png". Vacío = solo texto.
     logo: ""
   },
