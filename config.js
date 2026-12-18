@@ -11,7 +11,7 @@ window.FUNNEL = {
   marca: {
     nombre: "Patrimonio",
     // Ruta o URL de tu logo (opcional). Ejemplo: "logo.png". Vacío = solo texto.
-    logo: ""
+    logo.png: ""
   },
 
   // Textos de la primera pantalla
