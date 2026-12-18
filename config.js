@@ -3,34 +3,31 @@
   ------------------------
   Este es el único archivo de texto que necesitas cambiar para adaptar la página
   a tu negocio. Los colores y la tipografía están en estilos.css (arriba del todo).
-
-  El contenido de ejemplo es de un taller para dueños de consultorios dentales.
-  Reemplázalo completo con el tuyo: títulos, preguntas, WhatsApp y textos de entrega.
 */
 window.FUNNEL = {
   // Nombre corto del lead magnet. Se guarda en cada registro de tu hoja.
-  lead_magnet: "taller-agenda-llena",
+  lead_magnet: "clase-patrimonio",
 
   marca: {
-    nombre: "Tu marca",
+    nombre: "Ana Montanaro",
     // Ruta o URL de tu logo (opcional). Ejemplo: "logo.png". Vacío = solo texto.
     logo: ""
   },
 
   // Textos de la primera pantalla
   textos: {
-    antetitulo: "Taller gratuito para dueños de consultorio dental",
-    titulo: "Llena tu agenda con pacientes que regresan, sin bajar tus precios",
-    bajada: "Responde 3 preguntas y te envío el taller por WhatsApp. Toma menos de un minuto.",
-    incluye_titulo: "En el taller vas a ver",
+    antetitulo: "Clase gratuita para mujeres que quieren su propio patrimonio",
+    titulo: "Cómo convertir lo que ganas en un patrimonio propio, en automático y sin depender de tu fuerza de voluntad",
+    bajada: "Responde 3 preguntas y te envío la clase por WhatsApp. Toma menos de un minuto.",
+    incluye_titulo: "En la clase vas a ver",
     incluye: [
-      "Por qué los pacientes nuevos que llegan por descuento casi nunca regresan",
-      "El mensaje de seguimiento que reactiva a quien no vuelve en 6 meses",
-      "Cómo decidir cuánto invertir en anuncios con los números de tu propio consultorio"
+      "Por qué ganar bien y ahorrar «lo que sobra» casi nunca se convierte en patrimonio",
+      "Los 4 pilares de Mi Fondo Mi Voz para que una parte de tu ingreso se quede contigo cada mes, en automático",
+      "Cómo calcular cuánto necesitas para el día en que quieras bajar el ritmo"
     ],
     // Línea legal al pie del formulario (no la quites: es parte de tu aviso de privacidad)
     aviso_parcial: "Lo que escribas aquí se guarda aunque no termines, para poder ayudarte si se corta la conexión.",
-    boton_final: "Quiero el taller",
+    boton_final: "Quiero la clase",
     // Video opcional debajo del cuestionario. URL de YouTube tipo "https://www.youtube.com/embed/ID" o vacío.
     video_embed: ""
   },
@@ -41,34 +38,33 @@ window.FUNNEL = {
     - Las opciones con  descalifica: true  son las "puertas": si la persona elige una,
       queda como NO calificada (igual recibe el contenido, pero a Meta no se le avisa).
     - Una pregunta sin ninguna opción que descalifique sirve para conocer a la persona.
-    - Ideal: 3 preguntas, máximo 4.
   */
   preguntas: [
     {
-      id: "consultorio",
-      texto: "¿Tienes un consultorio propio funcionando?",
+      id: "situacion",
+      texto: "¿Hoy tienes un ingreso propio?",
       opciones: [
-        { texto: "Sí, ya atiendo pacientes", valor: "si" },
-        { texto: "Estoy por abrir", valor: "por_abrir", descalifica: true },
-        { texto: "Trabajo en el consultorio de alguien más", valor: "empleado", descalifica: true }
+        { texto: "Sí, trabajo en una empresa", valor: "empleada" },
+        { texto: "Sí, soy independiente o tengo mi negocio", valor: "independiente" },
+        { texto: "Por ahora no tengo ingreso propio", valor: "sin_ingreso", descalifica: true }
       ]
     },
     {
-      id: "pacientes",
-      texto: "¿Cuántos pacientes nuevos recibes al mes, más o menos?",
+      id: "capacidad",
+      texto: "¿Cuánto ganas al mes, más o menos?",
       opciones: [
-        { texto: "Menos de 10", valor: "menos_10", descalifica: true },
-        { texto: "Entre 10 y 30", valor: "10_30" },
-        { texto: "Más de 30", valor: "mas_30" }
+        { texto: "Menos de $40,000", valor: "menos_40k", descalifica: true },
+        { texto: "Entre $40,000 y $100,000", valor: "40k_100k" },
+        { texto: "Más de $100,000", valor: "mas_100k" }
       ]
     },
     {
       id: "freno",
-      texto: "¿Qué te frena más hoy?",
+      texto: "¿Qué te frena más para empezar a construir tu patrimonio?",
       opciones: [
-        { texto: "Llegan pacientes, pero no regresan", valor: "retencion" },
-        { texto: "Llegan muy pocos pacientes nuevos", valor: "captacion" },
-        { texto: "Llegan, pero solo buscan precio", valor: "precio" }
+        { texto: "No sé si podría sostener un ahorro cada mes", valor: "sostener" },
+        { texto: "Siempre lo dejo para después", valor: "postergar" },
+        { texto: "No sé en quién confiar mi dinero", valor: "confianza" }
       ]
     }
   ],
@@ -77,53 +73,45 @@ window.FUNNEL = {
   contacto: {
     pedir_correo: true,
     lada_por_defecto: "52",
-    // Lada y nombre del país. Deja las que apliquen a tu mercado.
     ladas: [
-      ["52", "México"], ["57", "Colombia"], ["54", "Argentina"], ["56", "Chile"],
-      ["51", "Perú"], ["593", "Ecuador"], ["502", "Guatemala"], ["506", "Costa Rica"],
-      ["507", "Panamá"], ["503", "El Salvador"], ["504", "Honduras"], ["591", "Bolivia"],
-      ["595", "Paraguay"], ["598", "Uruguay"], ["58", "Venezuela"], ["1", "Estados Unidos"],
-      ["34", "España"]
+      ["52", "México"], ["1", "Estados Unidos"]
     ]
   },
 
-  // Tu aviso de privacidad (puede ser la página privacidad.html de esta misma carpeta)
+  // Tu aviso de privacidad (página privacidad.html de esta misma carpeta)
   privacidad_url: "privacidad.html",
   privacidad: {
-    responsable: "Nombre completo o razón social del responsable",
-    correo_contacto: "privacidad@tudominio.com",
-    finalidad: "enviarte el contenido que pediste y contactarte por WhatsApp o correo para ofrecerte una llamada sobre nuestros servicios"
+    responsable: "Ana Montanaro",
+    correo_contacto: "asegurate@anamontanaro.mx",
+    finalidad: "enviarte la clase que pediste y contactarte por WhatsApp o correo para ofrecerte una llamada sobre nuestros servicios de planeación patrimonial"
   },
 
-  // Meta: el ID de tu pixel (conjunto de datos). Es público, no es un secreto.
+  // Meta: el ID de tu pixel (conjunto de datos). Se llena en el módulo 06.
   meta: {
     pixel_id: ""
   },
 
-  // URL de la aplicación web de Google Apps Script (termina en /exec).
-  // Vacío = la página funciona, pero no guarda nada. Úsalo así solo para probar el diseño.
+  // URL de la aplicación web de Google Apps Script (termina en /exec). Se llena en el módulo 05.
   apps_script_url: "",
 
   // WhatsApp donde la persona te escribe para pedir el contenido
   whatsapp: {
-    // Número con lada, solo dígitos. México: 52 + 10 dígitos.
-    numero: "525500000000",
+    numero: "525535942654",
     // {nombre} y {correo} se reemplazan solos. Deja el correo: te sirve para ligar el chat con tu hoja.
-    mensaje: "Hola, soy {nombre}. Me registré con el correo {correo} y quiero recibir el taller para llenar mi agenda.",
-    // Cómo se muestra el número si la persona prefiere copiarlo
-    numero_visible: "+52 55 0000 0000"
+    mensaje: "Hola Ana, soy {nombre}. Me registré con el correo {correo} y quiero recibir la clase para construir mi patrimonio.",
+    numero_visible: "+52 55 3594 2654"
   },
 
   // Página de entrega (gracias.html)
   entrega: {
-    titulo: "Listo, {nombre}. El taller te llega por WhatsApp.",
-    texto: "Lo envío por WhatsApp para poder resolver tus dudas en la misma conversación.",
+    titulo: "Listo, {nombre}. Tu clase te llega por WhatsApp.",
+    texto: "Te la envío por WhatsApp para poder resolver tus dudas en la misma conversación.",
     pasos: [
       "Toca el botón de abajo.",
       "Envía el mensaje que ya va escrito.",
-      "Te respondo con el enlace del taller."
+      "Te respondo con el enlace de la clase."
     ],
-    boton: "Pedir el taller por WhatsApp",
+    boton: "Pedir mi clase por WhatsApp",
     respaldo: "¿No se abrió WhatsApp? Escríbeme a este número:"
   }
 };
