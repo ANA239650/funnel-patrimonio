@@ -1,22 +1,23 @@
 /*
   TU MARCA: cambia solo este bloque.
   Colores en hexadecimal y el nombre de tus dos tipografías de Google Fonts
-  (si cambias las tipografías, cambia también el enlace <link> en index.html y gracias.html).
+  (si cambias las tipografías, cambia también el enlace de Google Fonts en los archivos .html).
 */
 :root {
-  --papel: #FAFAF7;          /* fondo de la página */
+  --papel: #FEFAEE;          /* fondo de la página (Marfil) */
   --superficie: #FFFFFF;     /* fondo de la tarjeta del cuestionario */
-  --tinta: #1B2430;          /* texto principal */
-  --tinta-suave: #556070;    /* texto secundario */
-  --accion: #2747C9;         /* botones principales */
-  --accion-texto: #FFFFFF;   /* texto sobre los botones */
-  --marcador: #FFE066;       /* resaltado de la respuesta elegida */
-  --whatsapp: #128C4A;       /* botón de WhatsApp */
+  --tinta: #2A070D;          /* texto principal (Vino) */
+  --tinta-suave: #6E5E57;    /* texto secundario (Topo oscurecido para que se lea) */
+  --accion: #2A070D;         /* botones principales (Vino) */
+  --accion-texto: #FEFAEE;   /* texto sobre los botones (Marfil) */
+  --marcador: #DDC8B5;       /* resaltado de la respuesta elegida (Arena) */
+  --whatsapp: #0E7A3F;       /* botón de WhatsApp */
   --error: #B42318;
 
-  --fuente-titulo: "Familjen Grotesk", "Arial Narrow", sans-serif;
-  --fuente-texto: "Atkinson Hyperlegible", Verdana, sans-serif;
+  --fuente-titulo: "Poppins", Arial, sans-serif;
+  --fuente-texto: "Poppins", Verdana, sans-serif;
   --radio: 12px;
+}
 }
 
 /* ---------- Base (no necesitas tocar de aquí para abajo) ---------- */
