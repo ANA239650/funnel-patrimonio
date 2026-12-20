@@ -92,7 +92,7 @@ window.FUNNEL = {
   },
 
   // URL de la aplicación web de Google Apps Script (termina en /exec). Se llena en el módulo 05.
-  apps_script_url: "",
+  apps_script_url: "https://script.google.com/macros/s/AKfycbwTKZApfHttComp9dMKuqWpQt1hky6ECNRUVRWjiIf6avPMDwSHsLeYDYuzskvgqY2o/exec",
 
   // WhatsApp donde la persona te escribe para pedir el contenido
   whatsapp: {
